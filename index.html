@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中信兄弟休賽季名單追蹤</title>
+<meta name="description" content="中信兄弟 2026 球季休賽季名單追蹤：最新動態、王威晨、洋投議約、確定簽回、啦啦隊異動與 60 人／16 人名單。">
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--ink:#1c1e24;--muted:#5b606b;--line:#e3e3dc;--yellow:#f5c400;--navy:#14213d;--green:#137333;--green-bg:#e6f4ea;--amber:#8a6100;--amber-bg:#fef7e0;--orange:#b45309;--orange-bg:#fff1e5;--red:#9b2c2c;--red-bg:#fdecec;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;line-height:1.75;font-size:16px}
+a{color:#0b57d0;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 64px}
+header.hero{background:var(--navy);color:#fff;padding:44px 0 34px;border-bottom:6px solid var(--yellow)}
+.hero .team{letter-spacing:.18em;font-size:.82rem;color:var(--yellow);font-weight:700}
+.hero h1{margin:.25em 0 .3em;font-size:2.2rem;line-height:1.25}
+.hero p{margin:0;color:#d7dce8;max-width:44em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 14px;font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-26px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 10px;text-align:center;box-shadow:0 4px 14px rgba(20,33,61,.08)}
+.stat b{display:block;font-size:2rem;line-height:1.1;color:var(--navy)}
+.stat span{color:var(--muted);font-size:.92rem}
+nav.toc{position:sticky;top:0;z-index:10;background:rgba(246,246,243,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:18px -18px 0;padding:10px 18px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+nav.toc a{color:var(--ink);padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.95rem}
+nav.toc a:hover{background:var(--yellow);text-decoration:none}
+section{margin-top:44px;scroll-margin-top:70px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:3px solid var(--yellow);padding-bottom:8px;margin-bottom:16px}
+.sec-head h2{margin:0;font-size:1.55rem}
+.count{color:var(--muted);font-size:.95rem}
+.lead{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin-bottom:14px}
+.badge{display:inline-block;border-radius:999px;padding:1px 12px;font-size:.85rem;font-weight:700;line-height:1.7}
+.b-green{background:var(--green-bg);color:var(--green)}
+.b-yellow{background:var(--amber-bg);color:var(--amber)}
+.b-orange{background:var(--orange-bg);color:var(--orange)}
+.b-red{background:var(--red-bg);color:var(--red)}
+.b-gray{background:#eceef1;color:#4b5563}
+.tag{display:inline-block;background:#f0f0ea;border-radius:999px;padding:0 10px;font-size:.85rem;color:var(--muted);margin:2px 2px 2px 0}
+.news-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:.92rem}
+.news h3{margin:.35em 0 .3em;font-size:1.18rem;line-height:1.5}
+.news h3 a{color:var(--ink)}
+.news p{margin:.4em 0}
+.src{font-size:.9rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;margin-top:12px}
+.src a{margin-right:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.person{text-align:center}
+.person .name{font-size:1.25rem;font-weight:800}
+.person .pos{color:var(--muted);margin-bottom:8px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:flex;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:none}
+.timeline time{flex:0 0 7.2em;font-weight:700;color:var(--navy)}
+.deadline{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.deadline .big{font-size:2rem;font-weight:800;color:var(--navy);line-height:1.2}
+.facts{list-style:none;margin:12px 0;padding:0}
+.facts li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.facts li:last-child{border-bottom:none}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.controls input{flex:1 1 220px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;font-size:1rem;background:var(--card)}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;font-size:.95rem;cursor:pointer}
+.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.roster-group{margin-bottom:20px}
+.roster-group h3{margin:0 0 10px}
+.names{display:flex;flex-wrap:wrap;gap:8px}
+.names .p{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 14px}
+.names .p small{display:block;font-size:.78rem}
+.hidden{display:none!important}
+#no-result{color:var(--muted);text-align:center;padding:24px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:.93rem}
+footer ol{padding-left:1.4em}footer li{margin-bottom:6px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.hero h1{font-size:1.8rem}.timeline li{flex-direction:column;gap:2px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap" style="padding-bottom:0">
+<div class="team">中信兄弟 CTBC BROTHERS</div>
+<h1>休賽季名單追蹤</h1>
+<p>2026 球季休賽季的最新動態、契約保留、非契約保留、簽回與洋投議約進度整理，並追蹤中職六隊啦啦隊的離隊、新成員與徵選消息。消息都標示來源與日期，以球團或聯盟正式公告為準。</p>
+<div class="meta"><span>最後查核 2026-12-31</span><span>名單公告日 2026-11-30</span><span>洋投議約期限 1月15日</span></div>
+</div></header>
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b>60</b><span>契約保留名單</span></div>
+<div class="stat"><b>16</b><span>非契約保留名單</span></div>
+<div class="stat"><b>9</b><span>已確定簽回</span></div>
+<div class="stat"><b>4</b><span>洋投待議約</span></div>
+</div>
+<nav class="toc">
+<a href="#news">最新動態</a><a href="#wang">王威晨</a><a href="#foreign">洋投議約</a><a href="#resign">確定簽回</a><a href="#cheer">啦啦隊</a><a href="#roster">名單</a><a href="#sources">來源</a>
+</nav>
+
+<section id="news">
+<div class="sec-head"><h2>最新動態</h2><span class="count">共 18 則 · 每日查核更新</span></div>
+<p class="lead">每天早上約 9:58 自動上網查核中信兄弟消息，每則附原文連結；球團／聯盟正式公告與媒體報導分開標示，尚未正式公告的動向會註明「未正式公告」，不寫成定案。最後查核：2026-12-31。</p>
+
+<article class="card news"><div class="news-top"><time>2026-12-30</time><span class="badge b-green">球團正式公告</span></div>
+<h3><a href="https://sports.ettoday.net/news/3297263" target="_blank" rel="noopener">中信兄弟正式公布名單調整：簽回張志豪、鄭凱文等 9 人，5 投手不續約、徐博瑋離隊</a></h3>
+<p>球團正式公告。中信兄弟 12 月 30 日公布 60 人契約保留名單外球員調整：確定簽回張志豪、鄭凱文、謝榮豪、林志綱、李聖裕、劉貴元、胡孟智、陳英睿、黃霆杉共 9 人；林展樟、陳柏均、馮皓、高秉洋、朱宏樺 5 名投手合約期滿不再續約；捕手徐博瑋因個人生涯規劃離隊，媒體報導新球季將轉戰台鋼雄鷹，惟台鋼尚未正式公告，屬未證實動向。名單外 16 人中僅剩自由球員王威晨尚未定案。球團表示，教練團人事定位及任務規劃，以及洋將與自由球員合約異動，待確認後將一併對外公告。</p>
+<div><span class="tag">張志豪</span><span class="tag">鄭凱文</span><span class="tag">徐博瑋</span><span class="tag">王威晨</span></div>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3297263" target="_blank" rel="noopener">ETtoday 2026-12-30</a>、<a href="https://udn.com/news/story/7001/9971334" target="_blank" rel="noopener">聯合新聞網 2026-12-30</a>、<a href="https://www.nownews.com/news/6904896" target="_blank" rel="noopener">NOWnews 2026-12-30</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5688145" target="_blank" rel="noopener">自由體育 2026-12-30</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-30</time><span class="badge b-gray">訓練</span></div>
+<h3><a href="https://sports.ettoday.net/news/3296798" target="_blank" rel="noopener">岳東華赴日訓練顛覆訓練觀念！陳傑憲認真給讚 曝私下反差</a></h3>
+<p>中信兄弟內野手岳東華休季赴日本東京 SPONOBA 訓練中心自主訓練，透過不同身體動作練習探索適合自己的打擊方式，官方頻道公開紀錄影片。</p>
+<div><span class="tag">岳東華</span></div>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3296798" target="_blank" rel="noopener">ETtoday 2026-12-30</a>、<a href="https://www.youtube.com/watch?v=HF4kHgup7tw" target="_blank" rel="noopener">中信兄弟官方頻道影片</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-29</time><span class="badge b-gray">啦啦隊</span></div>
+<h3><a href="https://sports.ettoday.net/news/3296501" target="_blank" rel="noopener">味全龍官宣權喜原等 4 人離隊 傳轉戰 Passion Sisters 仍未證實</a></h3>
+<p>味全龍 12 月 29 日正式宣布，Dragon Beauties 小龍女韓籍成員權喜原與口水、張晴、寧寧將於合約期滿後離隊，2027 年不再延續應援合作；練習生掌沛轉任 MC，新年度完整陣容預計 2027 年 2 月 20 日公布。權喜原下一站外傳中信兄弟 Passion Sisters，但 PS 經紀人乖姐 12 月 27 日回應「目前未規劃，並不了解她的合約狀況」，尚未證實。各隊啦啦隊異動整理見下方專區。</p>
+<div><span class="tag">權喜原</span><span class="tag">Passion Sisters</span></div>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3296501" target="_blank" rel="noopener">ETtoday 2026-12-29</a>、<a href="https://udn.com/news/story/7001/9968555" target="_blank" rel="noopener">聯合新聞網 2026-12-29</a>、<a href="https://news.tvbs.com.tw/entertainment/variety/4071228" target="_blank" rel="noopener">TVBS 2026-12-27</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-26</time><span class="badge b-gray">教練團</span></div>
+<h3><a href="https://www.nownews.com/news/6903733" target="_blank" rel="noopener">後藤駿太婉拒兄弟續約意願 2027年返歐力士任育成教練</a></h3>
+<p>前一軍打擊教練後藤駿太 12/25 在個人部落格透露，季後兄弟球團曾表達續約意願，他考量想投入育成工作而婉拒，2027 年重返老東家歐力士擔任育成教練。</p>
+<div><span class="tag">後藤駿太</span></div>
+<div class="src">來源：<a href="https://www.nownews.com/news/6903733" target="_blank" rel="noopener">NOWnews</a>、<a href="https://note.com/calm_peony9964/n/n67066240b8ce" target="_blank" rel="noopener">後藤駿太個人部落格</a>、<a href="https://sports.ltn.com.tw/news/paper/1783246" target="_blank" rel="noopener">自由體育</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-22</time><span class="badge b-yellow">合約 · 未正式公告</span></div>
+<h3><a href="https://sports.ettoday.net/news/3292593" target="_blank" rel="noopener">徐博瑋傳與台鋼雄鷹達成加盟共識 球團表示仍評估中、近期公布</a></h3>
+<p>多家媒體報導、球團未正式公告。ETtoday 2026-12-22 05:30 報導，徐博瑋未列入 60 人契約保留名單，據了解已與台鋼雄鷹達成加盟共識；台鋼針對各隊 60 人名單外球員評估，預計簽下約 3 人。TSNA 2026-12-22 10:52、自由體育 2026-12-22 12:35 亦報導徐博瑋可能轉戰台鋼。三立 2026-12-22 16:17 引述中信兄弟球團回應：除已完成簽約球員外，其他名單外選手仍持續評估與討論，相關人事規劃全數確認後於近期對外公布。自由體育 2026-12-22《戰力外乏人問津 徐博瑋準備破圈》指出，非契約保留名單 16 人多數也會留隊，徐博瑋據傳已被他隊相中，兄弟全力留人，但仍有一定機率轉隊。截至 2026-12-22 查核，尚無球團正式公告徐博瑋轉隊。</p>
+<p><strong>12/30 近況：</strong>中信兄弟球團正式公布，徐博瑋因個人生涯規劃離隊；ETtoday 等媒體報導他新球季將轉戰台鋼雄鷹，惟台鋼球團尚未正式公告，轉隊仍屬未證實動向。</p>
+<div><span class="tag">徐博瑋</span></div>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3292593" target="_blank" rel="noopener">ETtoday 2026-12-22 05:30</a>、TSNA 2026-12-22 10:52、自由體育 2026-12-22 12:35、<a href="https://www.setn.com/news/1959854" target="_blank" rel="noopener">三立新聞網 2026-12-22 16:17</a>、<a href="https://sports.ltn.com.tw/news/paper/1783247" target="_blank" rel="noopener">自由體育 2026-12-22</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-19</time><span class="badge b-gray">球員動態</span></div>
+<h3><a href="https://www.cna.com.tw/news/aspt/202612190129.aspx" target="_blank" rel="noopener">新聞盃軟式棒球賽王建民「投打二刀」 直呼體力有落差</a></h3>
+<p>中信兄弟投手教練王建民 12 月 19 日受邀參加第 9 屆新聞盃軟式棒球賽，擔任先發投手兼第 1 棒，投 2 局失 3 分皆非責失吞敗投、3 打席無安打獲 1 保送，並預告明年西武獅台灣系列賽 OB 傳奇對決預計 1 月開始準備。</p>
+<div><span class="tag">王建民</span></div>
+<div class="src">來源：<a href="https://www.cna.com.tw/news/aspt/202612190129.aspx" target="_blank" rel="noopener">中央社 2026-12-19</a>、<a href="https://tsna.com/article/207255" target="_blank" rel="noopener">TSNA</a>、<a href="https://news.videoland.com.tw/article/abcc6094-b22a-4e16-943e-426a9e2938ef.html" target="_blank" rel="noopener">緯來新聞網</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-18</time><span class="badge b-yellow">合約 · 未正式公告</span></div>
+<h3><a href="https://tsna.com/article/207192" target="_blank" rel="noopener">羅戈與勝騎士有機會回歸 雙方溝通順利</a></h3>
+<p>TSNA 報導，羅戈與勝騎士仍在與中信兄弟球團溝通續約、回歸意願高，但尚未正式簽約定案，複數年約仍待觀察。球團 12 月 18 日回應，目前針對洋將續約及新球員評估等相關事宜都還在持續討論與規劃中，待一切確認後再向大家公告；羅戈、勝騎士、德保拉、菲力士 4 名洋投目前皆尚未有正式續約公告。</p>
+<div><span class="tag">羅戈</span><span class="tag">勝騎士</span></div>
+<div class="src">來源：<a href="https://tsna.com/article/207192" target="_blank" rel="noopener">TSNA 2026-12-18</a>、<a href="https://sports.ettoday.net/news/3291264" target="_blank" rel="noopener">ETtoday</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-18</time><span class="badge b-gray">球團動態</span></div>
+<h3><a href="https://www.cna.com.tw/news/aspt/202612180168.aspx" target="_blank" rel="noopener">高英傑、呂明賜入列台灣棒球名人堂第 13 屆候選人</a></h3>
+<p>台灣棒球名人堂 12 月 17 日召開 2027 年名人提名會議，通過中信育樂副董事長高英傑與「亞洲巨砲」呂明賜為第 13 屆名人新增候選人，高英傑獲提名為奉獻類候選人。</p>
+<div><span class="tag">高英傑</span><span class="tag">呂明賜</span></div>
+<div class="src">來源：<a href="https://www.cna.com.tw/news/aspt/202612180168.aspx" target="_blank" rel="noopener">中央社 2026-12-18</a>、<a href="https://tsna.com/article/207202" target="_blank" rel="noopener">TSNA</a>、<a href="https://news.videoland.com.tw/article/048216e8-2038-4511-a664-b65d507cd2e2.html" target="_blank" rel="noopener">緯來新聞網</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-17</time><span class="badge b-yellow">合約 · 未正式公告</span></div>
+<h3><a href="https://news.videoland.com.tw/article/30b54584-b0e1-49bf-9f69-57e6ad336367.html" target="_blank" rel="noopener">中信兄弟仍在跟平野惠一談合約 進入細節討論</a></h3>
+<p>中信兄弟球團12月17日回應，與總教練平野惠一的合約仍在細節討論中，待一切確定後公布，教練團也可能有異動但尚未完全確定。</p>
+<p><strong>12/21 近況：</strong>自由體育 12/21 報導，平野惠一上週四參與球團會議，針對洋將補強、教練團調整、評估網羅戰力外球員等議題進行討論，續任合約已進入商討細節階段；球團表示持續與平野總教練保持良好溝通、合約細節仍在進行討論、待一切確定後再對外公布，尚未正式定案。</p>
+<p><strong>12/22 近況：</strong>自由體育 2026-12-22 05:30《中職洋帥30年首見》指出，中信兄弟仍未宣布明年總教練，傳平野惠一可望續任；球團先前回應合約細節仍在討論、確定後公布。狀態維持「續約商討中、未正式公告」。</p>
+<p><strong>12/28 近況：</strong>平野惠一 12 月 28 日出席中信集團棒球分享會，與青棒教練及球員交流。兄弟球團表示，與平野總教練針對合約內容的討論過程順利，目前仍就相關細節進行確認，後續尚有部分行政流程待完成，待一切確認後再對外公布，尚未正式定案。緯來與三立另報導，除了已離隊的後藤駿太，教練團還會有其他異動，離隊名單預計近期公布（媒體報導，名單尚未公布）。</p>
+<p><strong>12/30 近況：</strong>自由體育 2026-12-30 報導，平野惠一尚未正式在合約書上簽字，但來年幾乎確定繼續執教，若續任將是連續 4 年執教同隊的外籍總教練第一人；教練團成員仍待整合，除後藤駿太外預計還有教練離隊、另有新教練入團，球團可能近日先公布部分異動，待一切確認才一併公布（媒體報導，名單尚未公布）。球團同日公布球員名單調整時亦表示，教練團人事定位及任務規劃待確認後一併對外公告。狀態維持「續約商討中、未正式公告」。</p>
+<div><span class="tag">平野惠一</span></div>
+<div class="src">來源：<a href="https://news.videoland.com.tw/article/30b54584-b0e1-49bf-9f69-57e6ad336367.html" target="_blank" rel="noopener">緯來新聞網 2026-12-17</a>、<a href="https://sports.ltn.com.tw/news/paper/1783048" target="_blank" rel="noopener">自由體育 2026-12-21</a>、<a href="https://sports.ltn.com.tw/news/paper/1783245" target="_blank" rel="noopener">自由體育 2026-12-22</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5686082" target="_blank" rel="noopener">自由體育 2026-12-28</a>、<a href="https://news.videoland.com.tw/article/c2dffb49-40fa-46b8-b577-0f430e26899b.html" target="_blank" rel="noopener">緯來新聞網 2026-12-28</a>、<a href="https://sports.ettoday.net/news/3295906" target="_blank" rel="noopener">ETtoday 2026-12-28</a>、<a href="https://sports.ltn.com.tw/news/paper/1784215" target="_blank" rel="noopener">自由體育 2026-12-30</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-16</time><span class="badge b-green">球團公告</span></div>
+<h3><a href="https://tsna.com/article/207123" target="_blank" rel="noopener">中信兄弟售票網遭駭客入侵 部分會員個資及訂單資料外洩</a></h3>
+<p>中信育樂12月16日發布資安通告，委託宏碁資訊維運的中信育樂售票網遭外部駭客入侵，部分會員個人資料及訂單資料外洩，確認未涉及信用卡卡號或其他付款資訊，球團提醒球迷慎防假客服詐騙並更換重複使用的密碼。</p>
+<div class="src">來源：<a href="https://tsna.com/article/207123" target="_blank" rel="noopener">TSNA 2026-12-16</a>、<a href="https://news.videoland.com.tw/article/4b975a0b-8f49-43ff-a987-da7636d2332f.html" target="_blank" rel="noopener">緯來新聞網</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-16</time><span class="badge b-gray">球員動態</span></div>
+<h3><a href="https://www.cna.com.tw/news/aspt/202612160353.aspx" target="_blank" rel="noopener">曾頌恩擔任球芽基金新竹區頒獎嘉賓 勉小球員保持感恩的心</a></h3>
+<p>中信兄弟曾頌恩12月16日在新竹縣竹東鎮中山國小擔任球芽基金新竹區年度頒獎嘉賓，為10名棒球獎學金與15名閱讀獎學金得主頒獎，勉勵小球員保持感恩的心、兼顧練球與讀書。</p>
+<div><span class="tag">曾頌恩</span></div>
+<div class="src">來源：<a href="https://www.cna.com.tw/news/aspt/202612160353.aspx" target="_blank" rel="noopener">中央社 2026-12-16</a>、<a href="https://udn.com/news/story/7001/9944630" target="_blank" rel="noopener">聯合新聞網</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5675014" target="_blank" rel="noopener">自由體育</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-15</time><span class="badge b-gray">球員動態</span></div>
+<h3><a href="https://udn.com/news/story/7001/9940724" target="_blank" rel="noopener">伍立辰上個月官田入伍 預計明年3月完成軍事訓練</a></h3>
+<p>中信兄弟先發投手伍立辰上個月在台南官田營區入伍，預計明年3月完成軍事訓練後投入新賽季準備，1月起將利用週末假期展開新賽季訓練課表。</p>
+<div><span class="tag">伍立辰</span></div>
+<div class="src">來源：<a href="https://udn.com/news/story/7001/9940724" target="_blank" rel="noopener">聯合新聞網 2026-12-15</a>（報導源自伍立辰粉絲專頁 12 月 14 日公告）</div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-14</time><span class="badge b-gray">訓練</span></div>
+<h3><a href="https://sports.ltn.com.tw/news/breakingnews/5672526" target="_blank" rel="noopener">張士綸出席玉山青棒跑壘技術研習營 與張政禹分享跑壘觀念</a></h3>
+<p>中信兄弟張士綸12月14日與味全龍張政禹受邀擔任玉山青棒跑壘技術研習營客座講師，分享跑壘技術與觀念。</p>
+<div><span class="tag">張士綸</span></div>
+<div class="src">來源：<a href="https://sports.ltn.com.tw/news/breakingnews/5672526" target="_blank" rel="noopener">自由體育 2026-12-14</a>、<a href="https://sports.ettoday.net/news/3288680" target="_blank" rel="noopener">ETtoday</a>、<a href="https://news.videoland.com.tw/article/4e84e5a1-27b2-4fee-b48e-74e5fbd72d71.html" target="_blank" rel="noopener">緯來新聞網</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-12</time><span class="badge b-gray">合約</span></div>
+<h3><a href="https://tsna.com/article/206964" target="_blank" rel="noopener">林志綱談首次落在 60 人名單外：曾討論轉隊，最後決定續留兄弟</a></h3>
+<p>林志綱 12 日在彰化八卦山棒球場出席 BE HEROES 棒球訓練營受訪，談首次被放在 60 人保留名單外：收到通知難免失落，也清楚今年成績未達球團預期，曾與經紀公司討論轉隊可能，最後考量發展性與情誼決定續留兄弟；球團也告知需要他這個工具人角色，雙方已達回簽共識。他說今年一軍只出賽 1 場與季前受傷有關，希望明年放大優勢、爭取更多出賽。</p>
+<div><span class="tag">林志綱</span></div>
+<div class="src">來源：<a href="https://tsna.com/article/206964" target="_blank" rel="noopener">TSNA 2026-12-12</a>、<a href="https://sports.ettoday.net/news/3287644" target="_blank" rel="noopener">ETtoday 2026-12-12</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-11</time><span class="badge b-gray">訓練</span></div>
+<h3><a href="https://tsna.com/article/206939" target="_blank" rel="noopener">年輕投手站出來　中信送 5 名投手去日本訓練</a></h3>
+<p>球團推派 5 位投手由教練葉博文率領，前往日本筑波 INVIX 棒球中心進行專業訓練，結合筑波大學運動生物力學研究，導入 TrackMan 雷達與無標記動作捕捉等設備，為春訓與明年球季做準備。</p>
+<p><strong>12/18 近況：</strong>22 歲投手盧孟揚休賽季再度獲球團推派赴日，在筑波 INVIX 接受運科訓練，盼回台後與隊友分享所學；22 歲左投張祖恩則盼加強控球並突破心理層面，目標放眼國際舞台。</p>
+<p><strong>12/19 近況：</strong>徐磊表示期待此次訓練，將把今年不足之處向教練討教、盡量把收穫帶回來運用在明年賽季；游竣宥表示希望請教教練改善活動度並在賽季中持續維持，也希望把不錯的訓練分享給隊友。</p>
+<div><span class="tag">盧孟揚</span><span class="tag">張祖恩</span><span class="tag">游竣宥</span><span class="tag">徐磊</span><span class="tag">吳瑞璁</span><span class="tag">教練 葉博文</span></div>
+<div class="src">來源：<a href="https://tsna.com/article/206939" target="_blank" rel="noopener">TSNA 2026-12-11</a>、<a href="https://news.videoland.com.tw/article/223b31f1-24bf-4994-b1a3-173d61a38806.html" target="_blank" rel="noopener">緯來新聞網 2026-12-11</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5677374" target="_blank" rel="noopener">自由體育 2026-12-18（盧孟揚）</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5677282" target="_blank" rel="noopener">自由體育 2026-12-18（張祖恩）</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5678037" target="_blank" rel="noopener">自由體育 2026-12-19（徐磊）</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5678127" target="_blank" rel="noopener">自由體育 2026-12-19（游竣宥）</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-12-09</time><span class="badge b-gray">數據</span></div>
+<h3><a href="https://www.cna.com.tw/news/aspt/202612090221.aspx" target="_blank" rel="noopener">中職援護率結算　勝騎士最高、羅戈從墊底衝上第 2</a></h3>
+<p>本季投滿 120 局的投手中，援護率前兩名都是兄弟洋投：勝騎士 5.24 居首，羅戈 4.73 第 2。羅戈季中一度援護率墊底，後段 14 場豪取 10 勝，最終以 12 勝拿下勝投王。</p>
+<div class="src">來源：<a href="https://www.cna.com.tw/news/aspt/202612090221.aspx" target="_blank" rel="noopener">中央社 2026-12-09</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-11-30</time><span class="badge b-orange">合約 · 待確認</span></div>
+<h3><a href="https://sports.ettoday.net/news/3280986" target="_blank" rel="noopener">王威晨名列 60 人名單外　經紀公司：仍與兄弟協商中</a></h3>
+<p>王威晨因行使自由球員權利列入非契約保留名單，經紀公司表示仍持續與中信兄弟協商合約。截至 2026-12-31 尚無正式定案公告，詳見下方追蹤。</p>
+<p><strong>12/21 近況：</strong>自由體育 12/21 報導，中信兄弟球團與王威晨達成初步共識、雙方持續洽談合約細節，待球團年底底定教練團及球員名單後再就新約細節展開協商，新約月薪有機會挑戰百萬級；惟截至 2026-12-21 球團與聯盟尚無正式公告，王威晨狀態維持「仍待正式確認」。</p>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3280986" target="_blank" rel="noopener">ETtoday 2026-11-30</a>、<a href="https://sports.ltn.com.tw/news/paper/1783046" target="_blank" rel="noopener">自由體育 2026-12-21</a>、<a href="https://sports.ltn.com.tw/news/paper/1783048" target="_blank" rel="noopener">自由體育 2026-12-21</a></div></article>
+
+<article class="card news"><div class="news-top"><time>2026-11-22</time><span class="badge b-gray">冬盟</span></div>
+<h3><a href="https://www.cna.com.tw/news/aspt/202611220091.aspx" target="_blank" rel="noopener">王興楷肩傷後出戰日本冬盟　作為球隊唯一代表赴沖繩加強</a></h3>
+<p>19 歲野手王興楷本季受肩傷影響出賽不多，季後獲球團安排前往日本冬季聯盟（JWL），除肩膀強化訓練外，也學習身體管理與營養等課程。</p>
+<div class="src">來源：<a href="https://www.cna.com.tw/news/aspt/202611220091.aspx" target="_blank" rel="noopener">中央社 2026-11-22</a></div></article>
+</section>
+
+<section id="wang">
+<div class="sec-head"><h2>王威晨</h2><span class="badge b-orange">⚠ 仍待正式確認</span></div>
+<div class="card">
+<p>王威晨已行使自由球員權利，並列入非契約保留名單。截至最後查核日 2026-12-31，球團與聯盟都還沒有正式定案公告，去向未定。</p>
+<ul class="timeline">
+<li><time>2026-11-05</time><div>行使自由球員權利（來源：中華職棒公告，中央社報導）</div></li>
+<li><time>2026-11-30</time><div>列入非契約保留名單；經紀公司表示仍與中信兄弟協商中（來源：ETtoday，2026-11-30）</div></li>
+<li><time>2026-12-13～12-20</time><div>每日查核（12-13、12-14、12-15、12-16、12-17、12-18、12-19、12-20）：尚無球團或聯盟正式定案公告，狀態維持「仍待正式確認」。</div></li>
+<li><time>2026-12-21</time><div>最後查核：自由體育 2026-12-21 報導雙方達成初步共識、持續洽談合約細節，惟中信兄弟球團與中華職棒聯盟尚無正式定案公告，依正式公告標準仍非定案，狀態維持「仍待正式確認」。</div></li>
+<li><time>2026-12-22</time><div>最後查核：中信兄弟球團或中華職棒聯盟尚未正式公告王威晨續留或轉隊；2026-12-21 自由體育報導僅為初步共識、合約細節續談，不算正式定案，狀態維持「仍待正式確認」。</div></li>
+<li><time>2026-12-24～12-25</time><div>每日查核（12-24、12-25）：中信兄弟球團與中華職棒聯盟尚未正式公告王威晨續留或轉隊；2026-12-21 自由體育報導僅為初步共識、合約細節續談，2026-12-23 聯合新聞網專欄亦僅重述初步共識，均不算正式定案，狀態維持「仍待正式確認」。</div></li>
+<li><time>2026-12-26～12-29</time><div>每日查核（12-26、12-27、12-28、12-29）：中信兄弟球團與中華職棒聯盟尚未正式公告王威晨續留或轉隊；最新相關仍為 2026-12-21 自由體育初步共識、合約細節續談報導與 2026-12-23 聯合新聞網專欄重述，均不算正式定案。狀態維持「仍待正式確認」。</div></li>
+<li><time>2026-12-30</time><div>最後查核：中信兄弟球團與中華職棒聯盟尚未正式公告王威晨續留或轉隊；球團同日公布簽回 9 人與不續約名單，未含王威晨，並表示自由球員合約異動待確認後一併對外公告；最新相關仍為 2026-12-21 自由體育初步共識、合約細節續談報導與 2026-12-23 聯合新聞網專欄重述，均不算正式定案。狀態維持「仍待正式確認」。</div></li>
+<li><time>2026-12-31</time><div>最後查核：中信兄弟球團與中華職棒聯盟仍無正式定案公告，尚未正式公告王威晨續留或轉隊；最新相關仍為 2026-12-21 自由體育初步共識、合約細節續談報導，2026-12-30 球團公告簽回 9 人亦未含王威晨，均不算正式定案。狀態維持「仍待正式確認」。</div></li>
+</ul>
+<p class="lead" style="margin:16px 0 0">在正式公告出來之前，任何簽約或轉隊消息都還不是定案，請以中信兄弟球團與中華職棒的公告為準。</p>
+</div>
+</section>
+
+<section id="foreign">
+<div class="sec-head"><h2>洋投議約期限</h2><span class="count">4 人待確認</span></div>
+<p class="lead">截至 2026-12-30 查核，勝騎士、羅戈、德保拉與菲力士的 2027 年去留都還沒有正式續約公告，維持「待議約」，原球隊議約期限 1 月 15 日不變。緯來新聞網 12 月 29 日盤點指出，中信兄弟是目前 6 隊中尚未公布正式洋投續約名單的球隊，其中勝騎士、羅戈續留機會高（媒體報導，未正式公告）；球團 12 月 30 日亦表示洋將合約異動待確認後一併對外公告。杰克已加盟三星獅，未列入待議約 4 人。</p>
+<div class="card deadline"><div><div class="count">原球隊議約期限</div><div class="big">1月15日</div><div class="count">2027 年</div></div>
+<p style="margin:0">中職今年 6 月廢除俗稱「228 洋將條款」的規定，改訂每年 1 月 15 日為洋將與原球隊議約的最終期限。期限過後，未續約的洋將即視為自由球員。</p></div>
+<div class="grid">
+<div class="card person"><div class="name">勝騎士</div><div class="pos">洋投</div><span class="badge b-orange">尚無續約公告</span></div>
+<div class="card person"><div class="name">羅戈</div><div class="pos">洋投</div><span class="badge b-orange">尚無續約公告</span></div>
+<div class="card person"><div class="name">德保拉</div><div class="pos">洋投</div><span class="badge b-orange">尚無續約公告</span></div>
+<div class="card person"><div class="name">菲力士</div><div class="pos">洋投</div><span class="badge b-orange">尚無續約公告</span></div>
+</div>
+<div class="src">來源：<a href="https://news.videoland.com.tw/article/a00562b5-1af9-4600-b706-41e3b0e636b4.html" target="_blank" rel="noopener">緯來新聞網 2026-12-29</a>、<a href="https://udn.com/news/story/7001/9971334" target="_blank" rel="noopener">聯合新聞網 2026-12-30</a></div>
+</section>
+
+<section id="resign">
+<div class="sec-head"><h2>確定簽回</h2><span class="count">9 人</span></div>
+<p class="lead">9 人原列非契約保留名單，球團 2026-12-30 正式公布確定簽回；同日並公布林展樟、陳柏均、馮皓、高秉洋、朱宏樺 5 名投手不續約，徐博瑋因個人生涯規劃離隊（傳轉戰台鋼，未正式公告），名單外 16 人僅剩王威晨待正式確認。</p>
+<div class="grid">
+<div class="card person"><div class="name">張志豪</div><div class="pos">外野手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">鄭凱文</div><div class="pos">投手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">謝榮豪</div><div class="pos">投手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">林志綱</div><div class="pos">外野手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">李聖裕</div><div class="pos">外野手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">劉貴元</div><div class="pos">外野手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">胡孟智</div><div class="pos">捕手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">陳英睿</div><div class="pos">投手</div><span class="badge b-green">確定簽回</span></div>
+<div class="card person"><div class="name">黃霆杉</div><div class="pos">內野手</div><span class="badge b-green">確定簽回</span></div>
+</div>
+<div class="src">來源：<a href="https://udn.com/news/story/7001/9971334" target="_blank" rel="noopener">聯合新聞網 2026-12-30</a>、<a href="https://www.nownews.com/news/6904896" target="_blank" rel="noopener">NOWnews 2026-12-30</a>、<a href="https://sports.ettoday.net/news/3297263" target="_blank" rel="noopener">ETtoday 2026-12-30</a></div>
+</section>
+
+<section id="cheer">
+<div class="sec-head"><h2>啦啦隊</h2><span class="count">最後查核 2026-12-30</span></div>
+
+<h3 style="font-size:1.3rem;margin:0 0 6px">權喜原 · 一粒專區</h3>
+<p class="lead">兩位今年休賽季離隊的人氣成員，各自一張完整追蹤卡：已確定的離隊事實、還沒證實的下一站傳聞、時間軸與來源分開標示，追蹤到新東家正式官宣為止。</p>
+<div style="margin-bottom:16px"><span class="tag">權喜原：離開小龍女 · 傳 Passion Sisters 等隊（未證實）</span><span class="tag">一粒：Wing Stars 畢業 · 傳樂天桃猿</span><span class="tag">最後查核 2026-12-30</span></div>
+
+<div class="grid2">
+<article class="card">
+<div class="count">味全龍 Dragon Beauties · 韓籍</div>
+<h3 style="margin:.2em 0;font-size:1.5rem">權喜原</h3>
+<p class="lead">綽號「魚丸」·「怪物新人」· 味全韓籍三本柱之一</p>
+<p><span class="badge b-red">已確定：離開小龍女，2027 不再延續合作</span></p>
+<p><span class="badge b-yellow">下一站：傳 Passion Sisters 等隊，尚未證實</span></p>
+<ul class="facts">
+<li><strong>原屬：</strong>味全龍 Dragon Beauties 小龍女（韓籍）</li>
+<li><strong>離隊：</strong>合約期滿，2027 年不再延續應援合作（2026-12-29 球團正式宣布）</li>
+<li><strong>傳聞去向：</strong>中信兄弟 Passion Sisters（經紀人稱「目前未規劃」）、樂天桃猿、富邦悍將 — 皆未證實</li>
+<li><strong>最後查核：</strong>2026-12-30，尚無新東家官宣</li>
+</ul>
+<ul class="timeline">
+<li><time>2024</time><div>20 歲在韓國出道，曾為斗山熊等隊應援，獲封「怪物新人」（原本主修彩妝、沒有舞蹈基礎，跨界投入應援）</div></li>
+<li><time>2025-05-29</time><div>與金娜妍正式加盟小龍女，與李多慧組成「味全韓籍三本柱」，6 月 6 日天母首次登場</div></li>
+<li><time>來台期間</time><div>主場排班占比約 7 成，台北大巨蛋 16 場賽事全勤</div></li>
+<li><time>2026-12-27</time><div>外傳轉戰中信兄弟 Passion Sisters，PS 經紀人乖姐回應「目前未規劃，並不了解她的合約狀況」</div></li>
+<li><time>2026-12-29</time><div>味全龍正式宣布：與經紀公司討論後，2027 年不再延續應援合作，合約期滿離隊（媒體指另有中職球隊有意網羅，明年仍有機會留在台灣應援）</div></li>
+<li><time>2026-12-30</time><div>離隊官宣後發文向龍迷道別；富邦李珠珢、李雅英留言互動，引發粉絲猜測轉隊富邦，惟屬粉絲推測，下一站仍未官宣（來源：NOWnews 2026-12-30）</div></li>
+</ul>
+<p><strong>追蹤重點：</strong>下一站以新東家正式官宣為準。在那之前，Passion Sisters 或其他球隊的說法都只是傳聞，不寫成定案。</p>
+<!-- TODO-LINK: 權喜原專區網站網址待替換 -->
+<p><a href="#">專區網站</a> · <a href="#cheer-dragons">味全龍在各隊專區 ↓</a> · <a href="#cheer-brothers">Passion Sisters 現況 ↓</a></p>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3296501" target="_blank" rel="noopener">ETtoday 2026-12-29</a>、<a href="https://news.tvbs.com.tw/entertainment/variety/4071228" target="_blank" rel="noopener">TVBS 2026-12-27</a>、<a href="https://www.nownews.com/news/6903977" target="_blank" rel="noopener">NOWnews 權喜原介紹</a>、<a href="https://news.videoland.com.tw/article/219653e9-6296-4a96-b9e8-a91ef1e39eed.html" target="_blank" rel="noopener">緯來新聞網 2026-12-29</a>、<a href="https://www.nownews.com/news/6904809" target="_blank" rel="noopener">NOWnews 2026-12-30</a></div>
+</article>
+
+<article class="card">
+<div class="count">台鋼雄鷹 Wing Stars · 本名趙宜莉</div>
+<h3 style="margin:.2em 0;font-size:1.5rem">一粒</h3>
+<p class="lead">「粒保樂園」· 葉保弟應援曲爆紅 · 輔大雙主修學霸</p>
+<p><span class="badge b-red">已確定：自 Wing Stars 畢業，結束 3 年應援</span></p>
+<p><span class="badge b-yellow">下一站：傳樂天桃猿，尚未證實 · 本人先休息</span></p>
+<ul class="facts">
+<li><strong>原屬：</strong>台鋼雄鷹 Wing Stars（本名趙宜莉，首批成員）</li>
+<li><strong>離隊：</strong>2026-10 宣布畢業，11-29 畢業典禮結束 3 年應援</li>
+<li><strong>傳聞去向：</strong>樂天桃猿 — 尚未證實，本人表示下一階段未定、先休息</li>
+<li><strong>最後查核：</strong>2026-12-30，尚無新東家官宣</li>
+</ul>
+<ul class="timeline">
+<li><time>2023</time><div>通過徵選加入 Wing Stars，成為台鋼雄鷹首批啦啦隊成員（輔仁大學織品服裝、法文雙主修，多益 960 分；「一粒」是大學同學取的綽號）</div></li>
+<li><time>2024</time><div>場邊跳葉保弟應援曲爆紅，球迷戲稱「粒保樂園」開張，人氣席捲中職</div></li>
+<li><time>2026-10</time><div>台鋼宣布一粒等 7 名成員離隊；一粒發文感謝 3 年陪伴，表示下一階段尚未決定，有新動向會親自報告</div></li>
+<li><time>2026-11-29</time><div>Wing Stars 畢業典禮，換上禮服獻唱陳華〈如果我很平庸〉告別舞台（受訪表示捨不得，但以迎接新開始的心情面對，畢業後先休息放鬆）</div></li>
+</ul>
+<p><strong>追蹤重點：</strong>外傳轉戰樂天桃猿至今未獲本人或新東家證實；以一粒本人或新東家的正式公布為準。</p>
+<!-- TODO-LINK: 一粒專區網站網址待替換 -->
+<p><a href="#">專區網站</a> · <a href="#cheer-hawks">台鋼雄鷹在各隊專區 ↓</a> · <a href="#cheer-monkeys">樂天桃猿現況 ↓</a></p>
+<div class="src">來源：<a href="https://www.storm.mg/article/11170484" target="_blank" rel="noopener">風傳媒 2026-10-07</a>、<a href="https://star.ettoday.net/news/3280803" target="_blank" rel="noopener">ETtoday 星光雲 2026-11-30</a>、<a href="https://www.nownews.com/news/6896772" target="_blank" rel="noopener">NOWnews 2026-11-30</a>、<a href="https://news.tvbs.com.tw/life/2441267" target="_blank" rel="noopener">TVBS「粒保樂園」</a></div>
+</article>
+</div>
+<p class="lead">怎麼判讀：紅底是球團已正式公布的離隊事實；黃底的下一站都還是傳聞，未獲本人或新東家證實。在正式官宣出來之前，不把任何轉隊說法寫成定案。</p>
+
+<h3 style="font-size:1.3rem;margin:28px 0 6px">各隊啦啦隊休賽季異動</h3>
+<p class="lead">中職六隊 · 2027 球季。追蹤六隊啦啦隊的離隊／畢業、新成員、練習生與徵選進度。球團正式公布與媒體傳聞分開標示，未正式公告的不寫成定案。最後查核：2026-12-30。</p>
+
+<article class="card" id="cheer-brothers"><h3 style="margin-top:0">中信兄弟 Passion Sisters <span class="badge b-orange">2027 陣容待公布</span></h3>
+<p><span class="tag">練習生：貝貝、靖茹</span><span class="tag">待確認：權喜原（傳轉戰）</span></p>
+<p>貝貝、靖茹 2026 年 8 月以練習生身分亮相，是否轉正待球團公布。權喜原確定離開味全龍後外傳加盟 PS，經紀人乖姐 12 月 27 日回應「目前未規劃」，另有樂天、富邦等傳聞，皆尚未證實；截至 12 月 30 日尚無 2027 正式陣容或離隊公告。</p>
+<div class="src">來源：<a href="https://news.tvbs.com.tw/entertainment/variety/4071228" target="_blank" rel="noopener">TVBS 2026-12-27</a>、<a href="https://ctinews.com/news/items/D0xdjkV6WY" target="_blank" rel="noopener">中天新聞網 2026-08-27</a></div></article>
+
+<article class="card"><h3 style="margin-top:0">統一7-ELEVEn獅 UniGirls <span class="badge b-orange">徵選進行中</span></h3>
+<p><span class="tag">徵選：2027 年度徵選</span></p>
+<p>2027 UniGirls 徵選 11 月 11 日開跑、11 月 23 日收件截止，採非公開面試；新成員與離隊名單尚未公布。</p>
+<div class="src">來源：<a href="https://www.instagram.com/p/DflmtafBLEs/" target="_blank" rel="noopener">統一獅官方 IG 2026-11-11</a></div></article>
+
+<article class="card" id="cheer-monkeys"><h3 style="margin-top:0">樂天桃猿 Rakuten Girls <span class="badge b-yellow">傳聞 · 未正式公告</span></h3>
+<p><span class="tag">傳離隊：熊霓、琳妲、穆又甯、孟潔</span></p>
+<p>11 月 24 日媒體報導 4 人名列 2027「Thank You」名單，球團僅回應「以球團最終公告為主」；琳妲 12 月 12 日受訪表示仍在洽談階段、不管去留都不會去別隊。截至 12 月 30 日尚無正式公告。</p>
+<div class="src">來源：<a href="https://www.ctwant.com/amp/article/511083/" target="_blank" rel="noopener">CTWANT 2026-12-12</a>、<a href="https://news.videoland.com.tw/article/6a8e638b-d64f-4595-a969-d32d93c5e423.html" target="_blank" rel="noopener">緯來新聞網 2026-12-12</a></div></article>
+
+<article class="card"><h3 style="margin-top:0">富邦悍將 Fubon Angels <span class="badge b-orange">2027 陣容待公布</span></h3>
+<p><span class="tag">mini 成員：彤玥、Daisy、芋妮、珍妮佛、嘉盈、十一</span></p>
+<p>6 位培訓學員 2026 年 9 月升格為 Fubon Angels mini，12 月已投入富邦勇士籃球應援；2027 正式陣容、轉正與離隊名單尚未公布。</p>
+<div class="src">來源：<a href="https://rwdnews.sanlih.com.tw/klist/686914" target="_blank" rel="noopener">三立新聞網 Fubon Angels mini 專區</a></div></article>
+
+<article class="card" id="cheer-dragons"><h3 style="margin-top:0">味全龍 Dragon Beauties 小龍女 <span class="badge b-green">已正式公布</span></h3>
+<p><span class="tag">離隊：權喜原、口水、張晴、寧寧</span><span class="tag">轉任：掌沛（練習生 → MC）</span></p>
+<p>12 月 29 日球團正式宣布 4 人合約期滿離隊，權喜原 2027 年不再延續應援合作、下一站未定；新年度完整陣容預計 2027 年 2 月 20 日實體活動公布。</p>
+<div class="src">來源：<a href="https://sports.ettoday.net/news/3296501" target="_blank" rel="noopener">ETtoday 2026-12-29</a>、<a href="https://udn.com/news/story/7001/9968555" target="_blank" rel="noopener">聯合新聞網 2026-12-29</a></div></article>
+
+<article class="card" id="cheer-hawks"><h3 style="margin-top:0">台鋼雄鷹 Wing Stars <span class="badge b-green">已正式公布</span></h3>
+<p><span class="tag">畢業：一粒、李樂、妡0、艾琳、黃澄澄、筱雯、圈圈</span><span class="tag">新成員：侯安琁、沈鈺婕、林靚潔、陳佳琪、梁家瑀、黃安妤、趙在恩（韓籍）、李有京（韓籍）</span></p>
+<p>11 月 29 日第三屆決選選出 6 位新成員並歡送 7 位畢業成員，韓籍趙在恩、李有京 10 月 5 日已宣布加入；應援團長新血李俊瑋、曾滽敬入選，MC 沐妍 12 月 7 日宣布離隊。</p>
+<div class="src">來源：<a href="https://news.ebc.net.tw/news/sport/583121" target="_blank" rel="noopener">東森新聞 2026-11-30</a>、<a href="https://news.tvbs.com.tw/entertainment/variety/4062134" target="_blank" rel="noopener">TVBS 2026-12-07</a></div></article>
+</section>
+
+<section id="roster">
+<div class="sec-head"><h2>名單</h2><span class="count">60 人契約保留 ＋ 16 人非契約保留</span></div>
+<div class="controls">
+<input id="search" type="search" placeholder="搜尋球員姓名…" aria-label="搜尋球員姓名">
+<button class="chip active" data-filter="全部">全部</button>
+<button class="chip" data-filter="投手">投手</button>
+<button class="chip" data-filter="捕手">捕手</button>
+<button class="chip" data-filter="內野手">內野手</button>
+<button class="chip" data-filter="外野手">外野手</button>
+</div>
+<p id="no-result" class="hidden">找不到符合的球員，換個姓名或位置試試。</p>
+
+<h3 style="font-size:1.3rem">60 人契約保留名單 <span class="count">共 60 人</span></h3>
+<p class="lead">來源：中華職棒 2026-11-30 公告（NOWnews 整理）</p>
+
+<div class="roster-group" data-group><h3>投手（30 人）</h3><div class="names">
+<span class="p" data-pos="投手" data-name="林暉盛">林暉盛</span>
+<span class="p" data-pos="投手" data-name="魏碩成">魏碩成</span>
+<span class="p" data-pos="投手" data-name="王凱程">王凱程</span>
+<span class="p" data-pos="投手" data-name="黃玠瀚">黃玠瀚</span>
+<span class="p" data-pos="投手" data-name="江忠城">江忠城</span>
+<span class="p" data-pos="投手" data-name="李振昌">李振昌</span>
+<span class="p" data-pos="投手" data-name="游竣宥">游竣宥</span>
+<span class="p" data-pos="投手" data-name="鄭浩均">鄭浩均</span>
+<span class="p" data-pos="投手" data-name="鄧朝駿">鄧朝駿</span>
+<span class="p" data-pos="投手" data-name="徐磊">徐磊</span>
+<span class="p" data-pos="投手" data-name="呂昱廷">呂昱廷</span>
+<span class="p" data-pos="投手" data-name="大瀧幸治">大瀧幸治</span>
+<span class="p" data-pos="投手" data-name="余謙">余謙</span>
+<span class="p" data-pos="投手" data-name="蔡齊哲">蔡齊哲</span>
+<span class="p" data-pos="投手" data-name="王奕凱">王奕凱</span>
+<span class="p" data-pos="投手" data-name="曾品洋">曾品洋</span>
+<span class="p" data-pos="投手" data-name="呂彥青">呂彥青</span>
+<span class="p" data-pos="投手" data-name="陳琥">陳琥</span>
+<span class="p" data-pos="投手" data-name="黃恩賜">黃恩賜</span>
+<span class="p" data-pos="投手" data-name="盧孟揚">盧孟揚</span>
+<span class="p" data-pos="投手" data-name="劉亦智">劉亦智</span>
+<span class="p" data-pos="投手" data-name="陳冠穎">陳冠穎</span>
+<span class="p" data-pos="投手" data-name="伍立辰">伍立辰</span>
+<span class="p" data-pos="投手" data-name="錢可倫">錢可倫</span>
+<span class="p" data-pos="投手" data-name="張祖恩">張祖恩</span>
+<span class="p" data-pos="投手" data-name="吳俊偉">吳俊偉</span>
+<span class="p" data-pos="投手" data-name="洪晨勛">洪晨勛</span>
+<span class="p" data-pos="投手" data-name="巫宏威">巫宏威</span>
+<span class="p" data-pos="投手" data-name="賴承錯">賴承錯</span>
+<span class="p" data-pos="投手" data-name="石主恩">石主恩</span>
+</div></div>
+<div class="roster-group" data-group><h3>捕手（5 人）</h3><div class="names">
+<span class="p" data-pos="捕手" data-name="林吳晉瑋">林吳晉瑋</span>
+<span class="p" data-pos="捕手" data-name="焦子杰">焦子杰</span>
+<span class="p" data-pos="捕手" data-name="陳統恩">陳統恩</span>
+<span class="p" data-pos="捕手" data-name="高宇杰">高宇杰</span>
+<span class="p" data-pos="捕手" data-name="陳九登">陳九登</span>
+</div></div>
+<div class="roster-group" data-group><h3>內野手（15 人）</h3><div class="names">
+<span class="p" data-pos="內野手" data-name="張士綸">張士綸</span>
+<span class="p" data-pos="內野手" data-name="楊祥禾">楊祥禾</span>
+<span class="p" data-pos="內野手" data-name="張仁瑋">張仁瑋</span>
+<span class="p" data-pos="內野手" data-name="陳俊秀">陳俊秀</span>
+<span class="p" data-pos="內野手" data-name="蔡豐傑">蔡豐傑</span>
+<span class="p" data-pos="內野手" data-name="王政順">王政順</span>
+<span class="p" data-pos="內野手" data-name="黃韋盛">黃韋盛</span>
+<span class="p" data-pos="內野手" data-name="徐紹予">徐紹予</span>
+<span class="p" data-pos="內野手" data-name="許基宏">許基宏</span>
+<span class="p" data-pos="內野手" data-name="林瑞鈞">林瑞鈞</span>
+<span class="p" data-pos="內野手" data-name="江坤宇">江坤宇</span>
+<span class="p" data-pos="內野手" data-name="岳東華">岳東華</span>
+<span class="p" data-pos="內野手" data-name="王興楷">王興楷</span>
+<span class="p" data-pos="內野手" data-name="吳家畯">吳家畯</span>
+<span class="p" data-pos="內野手" data-name="許書誠">許書誠</span>
+</div></div>
+<div class="roster-group" data-group><h3>外野手（10 人）</h3><div class="names">
+<span class="p" data-pos="外野手" data-name="曾頌恩">曾頌恩</span>
+<span class="p" data-pos="外野手" data-name="許庭綸">許庭綸</span>
+<span class="p" data-pos="外野手" data-name="詹子賢">詹子賢</span>
+<span class="p" data-pos="外野手" data-name="黃鈞麟">黃鈞麟</span>
+<span class="p" data-pos="外野手" data-name="宋晟睿">宋晟睿</span>
+<span class="p" data-pos="外野手" data-name="施季定華">施季定華</span>
+<span class="p" data-pos="外野手" data-name="岳政華">岳政華</span>
+<span class="p" data-pos="外野手" data-name="林鈞瑋">林鈞瑋</span>
+<span class="p" data-pos="外野手" data-name="王羽飛">王羽飛</span>
+<span class="p" data-pos="外野手" data-name="机崇瑋">机崇瑋</span>
+</div></div>
+
+<h3 style="font-size:1.3rem;margin-top:36px">非契約保留名單 <span class="count">共 16 人</span></h3>
+<p class="lead">來源：<a href="https://www.cna.com.tw/news/aspt/202611300197.aspx" target="_blank" rel="noopener">中央社 2026-11-30</a></p>
+<div class="card">
+<p style="margin:0"><span class="badge b-green">已確定簽回（9 人，2026-12-30 球團公布）</span>
+<span class="badge b-red">離隊／不續約（6 人）</span>
+<span class="badge b-orange">仍待正式確認（王威晨）</span></p>
+<p>徐博瑋已離隊，傳轉戰台鋼、球團未正式公告；16 人去向至此全數底定，僅王威晨合約異動待球團確認後公告。</p>
+</div>
+
+<div class="roster-group" data-group><h3>投手（8 人）</h3><div class="names">
+<span class="p" data-pos="投手" data-name="林展樟">林展樟<small><span class="badge b-red">不續約</span></small></span>
+<span class="p" data-pos="投手" data-name="鄭凱文">鄭凱文<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="投手" data-name="陳英睿">陳英睿<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="投手" data-name="陳柏均">陳柏均<small><span class="badge b-red">不續約</span></small></span>
+<span class="p" data-pos="投手" data-name="馮皓">馮皓<small><span class="badge b-red">不續約</span></small></span>
+<span class="p" data-pos="投手" data-name="高秉洋">高秉洋<small><span class="badge b-red">不續約</span></small></span>
+<span class="p" data-pos="投手" data-name="謝榮豪">謝榮豪<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="投手" data-name="朱宏樺">朱宏樺<small><span class="badge b-red">不續約</span></small></span>
+</div></div>
+<div class="roster-group" data-group><h3>捕手（2 人）</h3><div class="names">
+<span class="p" data-pos="捕手" data-name="胡孟智">胡孟智<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="捕手" data-name="徐博瑋">徐博瑋<small><span class="badge b-yellow">已離隊 · 傳轉戰台鋼，未正式公告</span></small></span>
+</div></div>
+<div class="roster-group" data-group><h3>內野手（2 人）</h3><div class="names">
+<span class="p" data-pos="內野手" data-name="王威晨">王威晨<small><span class="badge b-orange">仍待正式確認 · 自由球員</span></small></span>
+<span class="p" data-pos="內野手" data-name="黃霆杉">黃霆杉<small><span class="badge b-green">確定簽回</span></small></span>
+</div></div>
+<div class="roster-group" data-group><h3>外野手（4 人）</h3><div class="names">
+<span class="p" data-pos="外野手" data-name="李聖裕">李聖裕<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="外野手" data-name="張志豪">張志豪<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="外野手" data-name="林志綱">林志綱<small><span class="badge b-green">確定簽回</span></small></span>
+<span class="p" data-pos="外野手" data-name="劉貴元">劉貴元<small><span class="badge b-green">確定簽回</span></small></span>
+</div></div>
+</section>
+
+<footer id="sources">
+<h2 style="color:var(--ink);font-size:1.3rem">資料來源</h2>
+<ol>
+<li>60 人契約保留名單：中華職棒 2026-11-30 公告（NOWnews 整理）</li>
+<li>非契約保留名單與確定簽回：<a href="https://www.cna.com.tw/news/aspt/202611300197.aspx" target="_blank" rel="noopener">中央社 2026-11-30</a></li>
+<li>王威晨行使自由球員：中華職棒公告，中央社報導，2026-11-05</li>
+<li>王威晨協商進度：ETtoday，2026-11-30</li>
+<li>洋投議約期限與續約狀態：<a href="https://sport.videoland.com.tw/newspage.aspx?sno=88205" target="_blank" rel="noopener">緯來體育台</a></li>
+<li>5 名投手赴日訓練：<a href="https://tsna.com/article/206939" target="_blank" rel="noopener">TSNA 2026-12-11</a>、<a href="https://news.videoland.com.tw/article/223b31f1-24bf-4994-b1a3-173d61a38806.html" target="_blank" rel="noopener">緯來新聞網 2026-12-11</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5677374" target="_blank" rel="noopener">自由體育 2026-12-18（盧孟揚）</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5677282" target="_blank" rel="noopener">自由體育 2026-12-18（張祖恩）</a></li>
+<li>援護率結算：<a href="https://www.cna.com.tw/news/aspt/202612090221.aspx" target="_blank" rel="noopener">中央社 2026-12-09</a></li>
+<li>王興楷日本冬盟：<a href="https://www.cna.com.tw/news/aspt/202611220091.aspx" target="_blank" rel="noopener">中央社 2026-11-22</a></li>
+<li>名單外簽回 9 人、5 投手不續約、徐博瑋離隊（球團正式公布）：<a href="https://udn.com/news/story/7001/9971334" target="_blank" rel="noopener">聯合新聞網 2026-12-30</a>、<a href="https://sports.ettoday.net/news/3297263" target="_blank" rel="noopener">ETtoday 2026-12-30</a>；徐博瑋傳轉戰台鋼為媒體報導、未正式公告</li>
+<li>平野惠一續約商討中、未正式公告：<a href="https://sports.ltn.com.tw/news/paper/1784215" target="_blank" rel="noopener">自由體育 2026-12-30</a>、<a href="https://sports.ltn.com.tw/news/breakingnews/5686082" target="_blank" rel="noopener">自由體育 2026-12-28</a></li>
+<li>洋投續約盤點（兄弟尚未公布正式名單）：<a href="https://news.videoland.com.tw/article/a00562b5-1af9-4600-b706-41e3b0e636b4.html" target="_blank" rel="noopener">緯來新聞網 2026-12-29</a></li>
+<li>各隊啦啦隊異動：<a href="https://sports.ettoday.net/news/3296501" target="_blank" rel="noopener">ETtoday 2026-12-29（味全龍）</a>、<a href="https://news.ebc.net.tw/news/sport/583121" target="_blank" rel="noopener">東森新聞 2026-11-30（台鋼）</a>、<a href="https://www.ctwant.com/amp/article/511083/" target="_blank" rel="noopener">CTWANT 2026-12-12（樂天，傳聞未正式公告）</a>、<a href="https://news.tvbs.com.tw/entertainment/variety/4071228" target="_blank" rel="noopener">TVBS 2026-12-27（中信）</a>、<a href="https://www.instagram.com/p/DflmtafBLEs/" target="_blank" rel="noopener">統一獅官方 IG 2026-11-11（徵選）</a>、<a href="https://rwdnews.sanlih.com.tw/klist/686914" target="_blank" rel="noopener">三立新聞網（富邦 mini）</a></li>
+</ol>
+<p>本頁最後查核日期：2026-12-31。名單與狀態以中信兄弟球團及中華職棒正式公告為準。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var input=document.getElementById('search');
+  var chips=document.querySelectorAll('.chip');
+  var players=document.querySelectorAll('#roster .p');
+  var groups=document.querySelectorAll('#roster [data-group]');
+  var noResult=document.getElementById('no-result');
+  var pos='全部';
+  function apply(){
+    var q=input.value.trim();
+    var visible=0;
+    players.forEach(function(el){
+      var ok=(pos==='全部'||el.dataset.pos===pos)&&(!q||el.dataset.name.indexOf(q)!==-1);
+      el.classList.toggle('hidden',!ok);
+      if(ok)visible++;
+    });
+    groups.forEach(function(g){
+      var any=g.querySelector('.p:not(.hidden)');
+      g.classList.toggle('hidden',!any);
+    });
+    noResult.classList.toggle('hidden',visible!==0);
+  }
+  input.addEventListener('input',apply);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      pos=c.dataset.filter;
+      apply();
+    });
+  });
+})();
+</script>
+</body>
+</html>
